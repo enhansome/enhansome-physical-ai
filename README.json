@@ -19,7 +19,7 @@
             "open_issues": 88,
             "owner": "google-deepmind",
             "repo": "mujoco_playground",
-            "stars": 2359,
+            "stars": 2360,
             "topics": []
           },
           "first_seen": "2026-11-01T11:10:43.535Z"
@@ -37,10 +37,10 @@
             "language": "C++",
             "license": "NOASSERTION",
             "last_commit": "2026-10-09T21:51:41Z",
-            "open_issues": 444,
+            "open_issues": 445,
             "owner": "bulletphysics",
             "repo": "bullet3",
-            "stars": 14932,
+            "stars": 14934,
             "topics": [
               "computer-animation",
               "game-development",
@@ -93,11 +93,11 @@
             "id": 970467647,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T19:41:57Z",
-            "open_issues": 525,
+            "last_commit": "2026-12-03T02:42:54Z",
+            "open_issues": 505,
             "owner": "newton-physics",
             "repo": "newton",
-            "stars": 6026,
+            "stars": 6032,
             "topics": [
               "newton-physics",
               "nvidia-warp",
@@ -123,7 +123,7 @@
             "open_issues": 0,
             "owner": "argonrobotics-ai",
             "repo": "alloy",
-            "stars": 92,
+            "stars": 94,
             "topics": [
               "ai-agents",
               "cloth-simulation",
@@ -253,10 +253,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-08-04T16:38:18Z",
-            "open_issues": 175,
+            "open_issues": 176,
             "owner": "mani-skill",
             "repo": "ManiSkill",
-            "stars": 3563,
+            "stars": 3565,
             "topics": [
               "embodied-ai",
               "reinforcement-learning",
@@ -343,11 +343,11 @@
             "id": 748713144,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T21:19:00Z",
-            "open_issues": 1060,
+            "last_commit": "2026-12-03T03:35:30Z",
+            "open_issues": 1044,
             "owner": "huggingface",
             "repo": "lerobot",
-            "stars": 29196,
+            "stars": 29214,
             "topics": []
           },
           "first_seen": "2026-08-28T16:29:58.204Z"
@@ -474,7 +474,7 @@
             "open_issues": 105,
             "owner": "robocurve",
             "repo": "inspect-robots",
-            "stars": 790,
+            "stars": 791,
             "topics": [
               "benchmark",
               "embodied-ai",
@@ -507,10 +507,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-08-24T16:27:13Z",
-            "open_issues": 386,
+            "open_issues": 387,
             "owner": "Physical-Intelligence",
             "repo": "openpi",
-            "stars": 14815,
+            "stars": 14829,
             "topics": []
           },
           "first_seen": "2026-11-01T11:10:43.535Z"
@@ -528,10 +528,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-17T22:53:19Z",
-            "open_issues": 343,
+            "open_issues": 344,
             "owner": "NVIDIA",
             "repo": "Isaac-GR00T",
-            "stars": 8433,
+            "stars": 8436,
             "topics": []
           },
           "first_seen": "2026-11-01T11:10:43.535Z"
@@ -552,7 +552,7 @@
             "open_issues": 20,
             "owner": "thu-ml",
             "repo": "RDT2",
-            "stars": 811,
+            "stars": 809,
             "topics": []
           },
           "first_seen": "2026-11-01T11:10:43.535Z"
@@ -573,7 +573,7 @@
             "open_issues": 55,
             "owner": "X-Square-Robot",
             "repo": "wall-x",
-            "stars": 1366,
+            "stars": 1368,
             "topics": []
           },
           "first_seen": "2026-11-01T11:10:43.535Z"
@@ -622,11 +622,11 @@
             "id": 910176789,
             "language": null,
             "license": "NOASSERTION",
-            "last_commit": "2026-11-19T05:20:52Z",
-            "open_issues": 14,
+            "last_commit": "2026-12-03T00:36:51Z",
+            "open_issues": 16,
             "owner": "NVIDIA",
             "repo": "cosmos",
-            "stars": 12511,
+            "stars": 12526,
             "topics": []
           },
           "first_seen": "2026-11-01T11:10:43.535Z"
@@ -647,7 +647,7 @@
             "open_issues": 1,
             "owner": "leggedrobotics",
             "repo": "robotic_world_model",
-            "stars": 745,
+            "stars": 746,
             "topics": []
           },
           "first_seen": "2026-08-28T16:29:58.204Z"
@@ -689,7 +689,7 @@
             "open_issues": 21,
             "owner": "NVIDIA",
             "repo": "DreamDojo",
-            "stars": 1133,
+            "stars": 1136,
             "topics": []
           },
           "first_seen": "2026-11-01T11:10:43.535Z"
@@ -782,10 +782,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-11-27T18:26:55Z",
-            "open_issues": 79,
+            "open_issues": 78,
             "owner": "google-deepmind",
             "repo": "mujoco_menagerie",
-            "stars": 4474,
+            "stars": 4486,
             "topics": [
               "mujoco",
               "robotics"
@@ -809,7 +809,7 @@
             "open_issues": 50,
             "owner": "leggedrobotics",
             "repo": "rsl_rl",
-            "stars": 3176,
+            "stars": 3179,
             "topics": []
           },
           "first_seen": "2026-08-28T16:29:58.204Z"
@@ -950,7 +950,7 @@
             "id": 1257863851,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T17:05:28Z",
+            "last_commit": "2026-12-01T23:59:02Z",
             "open_issues": 2,
             "owner": "provael",
             "repo": "provael",
@@ -996,7 +996,7 @@
             "open_issues": 29,
             "owner": "PKU-Alignment",
             "repo": "omnisafe",
-            "stars": 1173,
+            "stars": 1174,
             "topics": [
               "benchmark",
               "constraint-rl",
@@ -1083,7 +1083,7 @@
             "open_issues": 1,
             "owner": "AI45Lab",
             "repo": "IS-Bench",
-            "stars": 59,
+            "stars": 60,
             "topics": []
           },
           "first_seen": "2026-11-01T11:10:43.535Z"
@@ -1104,7 +1104,7 @@
             "open_issues": 0,
             "owner": "PKU-Alignment",
             "repo": "SafeVLA",
-            "stars": 170,
+            "stars": 171,
             "topics": []
           },
           "first_seen": "2026-11-01T11:10:43.535Z"
@@ -1148,8 +1148,8 @@
             "id": 127306752,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T15:55:27Z",
-            "open_issues": 141,
+            "last_commit": "2026-12-02T16:05:40Z",
+            "open_issues": 143,
             "owner": "ros2",
             "repo": "rosbag2",
             "stars": 450,
@@ -1290,7 +1290,7 @@
             "open_issues": 0,
             "owner": "Roboparty",
             "repo": "RP1",
-            "stars": 1263,
+            "stars": 1268,
             "topics": []
           },
           "first_seen": "2026-10-23T09:14:37.038Z"
@@ -1307,11 +1307,11 @@
             "id": 748713144,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T21:19:00Z",
-            "open_issues": 1060,
+            "last_commit": "2026-12-03T03:35:30Z",
+            "open_issues": 1044,
             "owner": "huggingface",
             "repo": "lerobot",
-            "stars": 29196,
+            "stars": 29214,
             "topics": []
           },
           "first_seen": "2026-08-28T16:29:58.204Z"
@@ -1332,7 +1332,7 @@
             "open_issues": 95,
             "owner": "TheRobotStudio",
             "repo": "SO-ARM100",
-            "stars": 8277,
+            "stars": 8301,
             "topics": []
           },
           "first_seen": "2026-08-28T16:29:58.204Z"
@@ -1353,7 +1353,7 @@
             "open_issues": 5,
             "owner": "roboninecom",
             "repo": "SO-ARM102",
-            "stars": 405,
+            "stars": 406,
             "topics": [
               "3d-printing",
               "imitation-learning",
@@ -1429,10 +1429,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-11-20T12:16:34Z",
-            "open_issues": 1442,
+            "open_issues": 1439,
             "owner": "steven2358",
             "repo": "awesome-generative-ai",
-            "stars": 12877,
+            "stars": 12882,
             "topics": [
               "ai",
               "artificial-intelligence",
@@ -1462,7 +1462,7 @@
             "open_issues": 54,
             "owner": "kiloreux",
             "repo": "awesome-robotics",
-            "stars": 7334,
+            "stars": 7339,
             "topics": [
               "robotics"
             ]
@@ -1485,7 +1485,7 @@
             "open_issues": 15,
             "owner": "GT-RIPL",
             "repo": "Awesome-LLM-Robotics",
-            "stars": 4507,
+            "stars": 4506,
             "topics": []
           },
           "first_seen": "2026-08-28T16:29:58.204Z"
@@ -1540,7 +1540,7 @@
             "open_issues": 1,
             "owner": "zchoi",
             "repo": "Awesome-Embodied-Robotics-and-Agent",
-            "stars": 1931,
+            "stars": 1932,
             "topics": [
               "agent",
               "awesome",
@@ -1757,7 +1757,7 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-30T11:07:09Z",
-            "open_issues": 12,
+            "open_issues": 13,
             "owner": "natnew",
             "repo": "awesome-ai-scientists",
             "stars": 21,
@@ -1803,7 +1803,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T22:25:30.327Z",
+    "last_updated": "2026-12-03T03:36:09.251Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Robotics + AI resources to learn, build, deploy, and stay current in Physical AI / Embodied AI. 🌟 Star if you like it!",
@@ -1812,10 +1812,10 @@
       "language": "MDX",
       "license": "MIT",
       "last_commit": "2026-11-21T15:52:50Z",
-      "open_issues": 15,
+      "open_issues": 14,
       "owner": "natnew",
       "repo": "awesome-physical-ai",
-      "stars": 179,
+      "stars": 180,
       "topics": [
         "ai",
         "awesome-list",
